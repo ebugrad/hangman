@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Game Saves
+Save/
+*.pkl
+
+# Virtual Environment
+venv/
+env/
